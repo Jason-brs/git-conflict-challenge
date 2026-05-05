@@ -1,1 +1,2 @@
-# git-conflict-challenge
+ quetes 1.6
+ 
